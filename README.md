@@ -2,6 +2,10 @@
 
 **Python Developer | Network Security & AI/ML Enthusiast | Building Secure & Intelligent Systems**
 
+![Python](https://img.shields.io/badge/Python-3776AB?logo=python&logoColor=white)
+![Focus](https://img.shields.io/badge/Focus-Network%20Security%20%26%20AI%2FML-0A66C2)
+![Open to Work](https://img.shields.io/badge/Open%20to%20Work-Python%20Developer-2ea44f)
+
 I build Python tools at the intersection of network security and machine learning — from fast asynchronous network scanners to ML-powered defensive systems.
 
 ## 🔭 Featured Projects
@@ -28,5 +32,5 @@ An asynchronous multi-port honeypot with a dual-layer ML engine for real-time th
 
 ## 📫 Connect with me
 
-- LinkedIn: [Mohammadreza Montazerfaraj](https://www.linkedin.com/in/mohammadreza-montazerfaraj-75045b2b2/)
+- LinkedIn: [Mohammadreza Montazerfaraj](https://www.linkedin.com/in/montazer-dev/)
 - GitHub: [@montazer-dev](https://github.com/montazer-dev)

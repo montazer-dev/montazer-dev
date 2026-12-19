@@ -1,9 +1,9 @@
 # Hi, I'm Mohammadreza Montazerfaraj 👋
 
-**Python Developer | Network Security & AI/ML Enthusiast | Building Secure & Intelligent Systems**
+**Python Developer | Network Security & Applied Machine Learning | Building Secure & Intelligent Systems**
 
 ![Python](https://img.shields.io/badge/Python-3776AB?logo=python&logoColor=white)
-![Focus](https://img.shields.io/badge/Focus-Network%20Security%20%26%20AI%2FML-0A66C2)
+![Focus](https://img.shields.io/badge/Focus-Network%20Security%20%26%20Applied%20Machine%20Learning-0A66C2)
 ![Open to Work](https://img.shields.io/badge/Open%20to%20Work-Python%20Developer-2ea44f)
 
 I build Python tools at the intersection of network security and machine learning — from fast asynchronous network scanners to ML-powered defensive systems.
